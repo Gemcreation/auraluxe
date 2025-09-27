@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffb26b"/>
+      <stop offset="1" stop-color="#ff6a00"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect x="8" y="8" width="54" height="32" rx="16" fill="url(#g)" />
+    <circle cx="26" cy="24" r="6" fill="white" opacity=".9"/>
+    <text x="72" y="32" font-size="26" font-family="Poppins, Arial, sans-serif" font-weight="800" fill="#151515">Auraluxe</text>
+  </g>
+</svg>

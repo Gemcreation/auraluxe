@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AuraFlex — Audio Shop</title>
+  <meta name="description" content="Auraluxe sells premium earphones, headphones, and audio accessories with fast delivery.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" href="assets/img/hero.jpg" as="image">
+</head>
+
+<body>
+<header class="header" id="top">
+  <div class="container nav">
+    <a class="brand" href="#top"><img src="assets/img/logo.svg" alt="AuraFlex logo" width="180"></a>
+    <nav>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu">☰</button>
+      <ul id="menu" class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="product.html">Products</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li>
+          <button class="icon-btn" id="openCart" aria-label="Open cart">🛒 <span id="cartCount" class="badge">0</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Products -->
+  <section id="products" class="section">
+    <div class="container">
+      <h2 class="center">Special For You</h2>
+      <p class="lead center">Top-rated picks recommended by our audio experts.</p>
+      <div class="grid grid--3 reveal" id="productGrid">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section section--alt">
+    <div class="container grid grid--3">
+      <article class="feature reveal">
+        <img src="assets/img/headphone.svg" alt="" width="72">
+        <h3>Immersive Sound</h3>
+        <p>Engineered drivers deliver detailed highs and punchy lows for every genre.</p>
+      </article>
+      <article class="feature reveal">
+        <img src="assets/img/earbuds.svg" alt="" width="72">
+        <h3>Comfortable Fit</h3>
+        <p>Soft ear tips and memory foam cushions for long listening sessions.</p>
+      </article>
+      <article class="feature reveal">
+        <img src="assets/img/speaker.svg" alt="" width="72">
+        <h3>Long Battery Life</h3>
+        <p>Up to 40 hours on a single charge with fast USB‑C charging.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Support -->
+  <section id="support" class="section">
+    <div class="container grid grid--2">
+      <div class="card reveal">
+        <h3>Need help choosing?</h3>
+        <p>Message our specialists via chat for fit and sound advice tailored to your taste.</p>
+        <a class="btn" href="#products">Start shopping</a>
+      </div>
+      <div class="card reveal">
+        <h3>Hassle-free returns</h3>
+        <p>30-day trial. If you’re not happy, send them back — no hard feelings.</p>
+        <a class="btn btn--ghost" href="#top">Return policy</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Cart Drawer -->
+<aside class="drawer" id="cartDrawer" aria-hidden="true">
+  <div class="drawer__panel">
+    <header class="drawer__head">
+      <h3>My Cart</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Close cart">✕</button>
+    </header>
+    <div id="cartItems" class="drawer__items"></div>
+    <div class="drawer__coupon">
+      <input type="text" id="coupon" placeholder="Enter Discount Code">
+      <button class="btn btn--mini" id="applyCoupon">Apply</button>
+    </div>
+    <div class="drawer__total">
+      <div><span>Subtotal</span><strong id="subtotal">$0.00</strong></div>
+      <div><span>Total</span><strong id="total">$0.00</strong></div>
+      <button class="btn btn--big w-100">Checkout</button>
+    </div>
+  </div>
+  <div class="drawer__backdrop" id="backdrop"></div>
+</aside>
+
+<!-- Product Modal -->
+<div class="modal" id="productModal" aria-hidden="true">
+  <div class="modal__panel">
+    <button class="icon-btn modal__close" id="closeModal" aria-label="Close">✕</button>
+    <div class="modal__body" id="modalBody"><!-- JS fills --></div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div><img src="assets/img/logo.svg" width="150" alt=""><p>© <span id="year"></span> Auraluxe</p></div>
+    <ul>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#features">Why Us</a></li>
+      <li><a href="#support">Support</a></li>
+    </ul>
+    <ul>
+      <li><a href="#top">Back to top ↑</a></li>
+      <li><a href="mailto:support@auraluxe.local">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>
